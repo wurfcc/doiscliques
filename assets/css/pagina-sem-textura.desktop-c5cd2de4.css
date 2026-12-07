@@ -1,0 +1,13 @@
+/* ===== Override local: sem a textura de grão nesta página =====
+   A textura global (body::after com mix-blend-mode overlay) continua
+   definida no CSS compartilhado do site; aqui ela é apenas desativada
+   para esta página, sem alterar cores, tipografia, layout ou o CTA. */
+body::after {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+  background-image: none !important;
+  mix-blend-mode: normal !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}

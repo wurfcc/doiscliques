@@ -1,0 +1,201 @@
+/* Valores neutros de bootstrap visual. Substituir após o primeiro briefing. */
+
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); font-weight: var(--font-weight-body); font-size: var(--font-body-size); }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+button, input, select, textarea { font: inherit; }
+h1, h2, h3, h4, h5, h6 { margin: 0; color: var(--color-title); font-family: var(--font-heading); font-weight: var(--font-weight-heading); line-height: var(--line-height-heading); overflow-wrap: break-word; }
+h1 { font-size: var(--font-h1); }
+h2 { font-size: var(--font-h2); }
+h3 { font-size: var(--font-h3); }
+h4, h5, h6 { font-size: var(--font-body-size); }
+p { margin: 0; line-height: var(--line-height-body); overflow-wrap: break-word; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 4px; }
+
+.section { display: flex; flex-direction: column; position: relative; width: auto; padding-block: var(--section-space); padding-inline: var(--page-gutter); }
+.container { display: flex; flex-direction: column; width: 100%; min-width: 0; max-width: var(--container-max); margin-inline: auto; padding-inline: 0; }
+.starter { display: flex; flex-direction: column; align-items: flex-start; gap: var(--layout-gap); }
+.starter > p { width: 640px; max-width: 100%; }
+.eyebrow { font-size: var(--font-small); font-weight: 500; }
+
+@media (max-width: 1440px) {
+  
+}
+
+@media (max-width: 1024px) {
+  
+}
+
+@media (max-width: 767px) {
+  
+  h1, h2, h3, h4, h5, h6, p, .starter > p { width: auto; max-width: none; min-width: 0; }
+}
+
+/* Textura de grão sobre toda a página (mesclagem + opacidade 60%) */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  pointer-events: none;
+  background-image: url("../img/local-9ea386d689287311ddfd3d12-9ea386d689287311ddfd3d12bc38da364e81a12c737dbc54ac47b46695f31529.png");
+  background-repeat: repeat;
+  background-position: center;
+  background-size: 160px 160px;
+  mix-blend-mode: overlay;
+  opacity: 0.6;
+}
+
+/* ===== CTA de contato: fundo e borda animados ===== */
+
+/* O novo CTA passa a compor a altura do bloco central do hero */
+.forma-e-19c81d57-4bd1-45fb-af26-f034627a250c {
+  height: auto !important;
+}
+
+.btn-contato {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  max-width: 100%;
+  min-width: 0;
+  padding: 22px 52px;
+  border: 0;
+  border-radius: 999px;
+  font-family: "Satoshi Variable", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  text-align: center;
+  text-decoration: none;
+  color: #1A1500;
+  background-color: #F1B200;
+  background-image: linear-gradient(110deg, #F1B200 0%, #FFD84D 18%, #FFF0A8 36%, #FFC400 58%, #F1B200 76%, #FFE066 100%);
+  background-size: 260% 100%;
+  background-position: 0% 50%;
+  box-shadow: 0 12px 28px rgba(241, 178, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  isolation: isolate;
+  animation: btn-contato-fill 6s ease-in-out infinite;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  will-change: background-position, transform;
+}
+
+/* Borda animada: anel de gradiente que desliza ao redor do botão */
+.btn-contato::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  padding: 3px;
+  background-image: linear-gradient(90deg, #FFE98A, #F1B200, #FFF6CC, #FFB800, #FFE98A, #F1B200);
+  background-size: 300% 100%;
+  background-position: 0% 50%;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 0;
+  animation: btn-contato-border 4s linear infinite;
+}
+
+/* Brilho que atravessa o botão */
+.btn-contato::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-image: linear-gradient(100deg, rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0.85) 50%, rgba(255, 255, 255, 0) 62%);
+  background-size: 220% 100%;
+  background-position: 180% 50%;
+  pointer-events: none;
+  z-index: 1;
+  animation: btn-contato-sheen 3.6s ease-in-out infinite;
+}
+
+.btn-contato__label {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+}
+
+.btn-contato:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 18px 38px rgba(241, 178, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.btn-contato:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.btn-contato:focus-visible {
+  outline: 3px solid #FFE98A;
+  outline-offset: 5px;
+}
+
+@keyframes btn-contato-fill {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes btn-contato-border {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+@keyframes btn-contato-sheen {
+  0% { background-position: 180% 50%; }
+  55%, 100% { background-position: -80% 50%; }
+}
+
+@media (max-width: 767px) {
+  .btn-contato {
+    align-self: center;
+    margin-inline: auto;
+    width: auto;
+    max-width: 100%;
+    padding: 20px 32px;
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-contato,
+  .btn-contato::before,
+  .btn-contato::after {
+    animation: none;
+  }
+
+  .btn-contato {
+    background-position: 50% 50%;
+  }
+
+  .btn-contato::before {
+    background-image: none;
+    background-color: #FFE98A;
+  }
+
+  .btn-contato::after {
+    display: none;
+  }
+
+  .btn-contato:hover {
+    transform: none;
+  }
+}
+
+/* Fundo do documento na cor da identidade: nenhuma área além da seção
+   pode aparecer como faixa branca no fim da página. */
+html {
+  background-color: var(--color-bg);
+}
