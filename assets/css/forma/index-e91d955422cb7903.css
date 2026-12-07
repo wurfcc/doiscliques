@@ -1,0 +1,71 @@
+@layer forma-element-edits-5be2bee4-985d-4146-9094-e52aafd2cb39;
+
+@layer forma-element-edits-5be2bee4-985d-4146-9094-e52aafd2cb39 {
+  .forma-e-3a933f78-03d5-4522-b0b7-91b147e72677 {
+    background-color: #480000 !important;
+  }
+}
+
+.forma-e-3a933f78-03d5-4522-b0b7-91b147e72677 {
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 0px !important;
+  margin: 0px !important;
+  padding: 100px 0px !important;
+}
+
+.forma-e-f51a22c4-5ab9-4e89-bf86-b3d14e7aee0f {
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-flow: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  gap: 24px !important;
+  width: 100% !important;
+  max-width: 1280px !important;
+  min-width: 0px !important;
+  padding: 0px !important;
+  margin: 0px !important;
+}
+
+.forma-e-714da8f5-7bbe-4c51-af08-84f107fffcdd {
+  box-sizing: border-box !important;
+  min-width: 0px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  font-family: inherit !important;
+  font-size: clamp(28px, 4vw, 52px) !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.035em !important;
+  font-weight: 650 !important;
+  color: inherit !important;
+  margin: 0px !important;
+}
+
+.forma-e-2f81f902-77a7-4df2-9e49-856d1dcb9d4c {
+  box-sizing: border-box !important;
+  display: block !important;
+  min-width: 0px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-top: 18px !important;
+  font-style: inherit !important;
+  font-variant: inherit !important;
+  font-weight: inherit !important;
+  font-stretch: inherit !important;
+  font-size: inherit !important;
+  font-family: inherit !important;
+  font-optical-sizing: inherit !important;
+  font-size-adjust: inherit !important;
+  font-kerning: inherit !important;
+  font-feature-settings: inherit !important;
+  font-variation-settings: inherit !important;
+  font-language-override: inherit !important;
+  line-height: 1.6 !important;
+  color: inherit !important;
+  opacity: 0.8 !important;
+  margin: 0px !important;
+}
